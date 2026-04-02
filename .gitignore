@@ -1,1 +1,12 @@
+target/
+node_modules/
+dist/
+.idea/
+.vscode/
+*.log
+*.class
+*.jar
+.DS_Store
+backend/.mvn/
+frontend/.vite/
 .worktrees/
